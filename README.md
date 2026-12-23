@@ -16,7 +16,6 @@ You will see an interface that is just for `demonstrating` the graph
 
 ## Tech stack
 1. React
-2. Redux
 
 ## License
 
